@@ -44,10 +44,10 @@ Both creatives were designed using Nexlevr's brand identity and visual theme.
 
 ## 🔗 Project Links
 
-- 📄 [View Complete Project Report – Google Docs]((https://docs.google.com/document/d/1xGpu3AYRp_j2OMLTqZ7s558jnHnAZqmZgfN4cVdgQBo/edit?usp=sharing))
-- 📱 [View Instagram Post – Version A](PASTE_VERSION_A_LINK_HERE)
-- 📱 [View Instagram Post – Version B](PASTE_VERSION_B_LINK_HERE)
-- 📊 [View A/B Testing Results](PASTE_SPREADSHEET_LINK_HERE)
+- 📄 [View Complete Project Report – Google Docs](https://docs.google.com/document/d/1xGpu3AYRp_j2OMLTqZ7s558jnHnAZqmZgfN4cVdgQBo/edit?usp=sharing)
+- 📱 [View Instagram Post – Version A](Post 1.png)
+- 📱 [View Instagram Post – Version B](Post 2.png)
+- 📊 [View A/B Testing Results](NEXLEVR – AB TESTING AND RESULTS REPORT.pdf)
 
 ## 🛠️ Tools Used
 
