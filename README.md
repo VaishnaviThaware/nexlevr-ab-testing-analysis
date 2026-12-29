@@ -1,69 +1,76 @@
 # Nexlevr – A/B Testing and Results Analysis
 
-## Project Overview
+### Digital Marketing & AI Internship | Quest 2
 
-As part of my Digital Marketing and AI Internship at Nexlevr, I completed an A/B testing task to compare two different advertisement creatives.
+## 📌 Project Overview
 
-The objective was to understand how different advertising headlines influence audience attention and identify which creative performs better.
+This project focuses on A/B testing two advertisement creatives created for Nexlevr AI Studio.
 
-## Campaign Details
+The objective was to compare two different advertising headlines and understand which creative attracted more audience attention.
 
-**Brand:** Nexlevr AI Studio
+## 🎯 Project Objectives
 
-**Platform:** Instagram
+- Create two advertisement variations.
+- Compare different advertising headlines.
+- Observe audience response.
+- Identify the better-performing creative.
+- Understand the importance of A/B testing in digital marketing.
 
-**Testing Type:** A/B Testing
+## 🎨 Advertisement Creatives
 
-**Campaign:** Digital Marketing and AI Internship Promotion
+**Version A – Learn. Create. Grow.**
 
-## Advertisement Creatives
+*Build Your Future!*
 
-### Version A – Learning-Focused Approach
+**Version B – Your Future Starts Here!**
 
-**Headline:** LEARN. CREATE. GROW. – Build Your Future!
+Both creatives were designed using Nexlevr's brand identity and visual theme.
 
-This creative focuses on learning, creativity and personal growth.
-
-### Version B – Future-Focused Approach
-
-**Headline:** YOUR FUTURE STARTS HERE!
-
-This creative focuses on future opportunities and skill development.
-
-## Testing Objective
-
-- Compare audience response to two advertisement headlines.
-- Understand which creative attracts more attention.
-- Identify useful approaches for future promotional campaigns.
-
-## Key Findings
+## 📊 Key Findings
 
 - Version A received comparatively higher views.
 - Version B received comparatively lower views.
 - The learning-focused headline showed a better initial response.
 
-## Conclusion
+**Final Observation:** Version A was the better-performing creative based on the initial view comparison.
 
-Based on the initial observations, Version A performed better in attracting audience attention.
+## 📁 Project Files
 
-This task helped me understand the importance of A/B testing in digital marketing and how analysing audience responses can improve advertising strategies.
+| File | Description |
+|---|---|
+| Advertisement Creatives | Both A/B advertisement designs |
+| A/B Test Results | Performance tracking spreadsheet |
+| A/B Testing Report | Summary of findings and recommendations |
 
-## Tools Used
+## 🔗 Project Links
 
-- ChatGPT – Campaign analysis and report preparation.
-- Canva – Advertisement creative design.
-- Instagram Insights – Performance observation.
-- Microsoft Excel – Results tracking and comparison.
+- 📄 [View Complete Project Report – Google Docs]((https://docs.google.com/document/d/1xGpu3AYRp_j2OMLTqZ7s558jnHnAZqmZgfN4cVdgQBo/edit?usp=sharing))
+- 📱 [View Instagram Post – Version A](PASTE_VERSION_A_LINK_HERE)
+- 📱 [View Instagram Post – Version B](PASTE_VERSION_B_LINK_HERE)
+- 📊 [View A/B Testing Results](PASTE_SPREADSHEET_LINK_HERE)
 
-## Skills Learned
+## 🛠️ Tools Used
 
-- A/B Testing
-- Advertisement Analysis
-- Social Media Marketing
-- Performance Tracking
-- Creative Strategy
-- Data Interpretation
+- ChatGPT – Advertisement copy and analysis
+- Canva – Advertisement creative design
+- Instagram – Publishing and performance observation
+- Google Docs – Report preparation
+- Microsoft Excel / Google Sheets – Results tracking
+
+## 💡 Learning Outcomes
+
+Through this project, I learned:
+
+- How A/B testing works.
+- How to compare advertising creatives.
+- The importance of headlines in advertisements.
+- How to observe social media performance.
+- How to use results to improve marketing strategies.
+
+## 🏁 Conclusion
+
+This project provided practical experience in advertisement creation and A/B testing. It helped me understand how small creative differences can influence audience response and how performance observations can guide future marketing decisions.
 
 ---
 
-**Project completed as part of the Nexlevr Digital Marketing & AI Internship Programme.**
+**Created as part of the Nexlevr Digital Marketing & AI Internship Programme.**
